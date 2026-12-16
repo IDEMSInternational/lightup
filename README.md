@@ -149,8 +149,10 @@ tools/c-reference/          builds the original C generator to record
                             reference puzzles (needs gcc and a checkout
                             of the original collection next to this one)
 android/                    Capacitor's Android project
-ios/                        Capacitor's iOS project (with Apple's privacy
-                            manifest, App/App/PrivacyInfo.xcprivacy)
+ios/                        Capacitor's iOS project, for iPhone and iPad (with
+                            Apple's privacy manifest, App/App/PrivacyInfo.xcprivacy,
+                            and App/App/GameViewController.swift, which keeps
+                            the page clear of iPad window controls)
 .github/workflows/          iOS - Release and Android - Release, which run
                             the releases shared by every game
                             (games-common-core/ios-release/, android-release/)
