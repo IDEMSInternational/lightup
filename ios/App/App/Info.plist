@@ -51,11 +51,25 @@
 	<array>
 		<string>armv7</string>
 	</array>
+	<!-- iPhone: portrait only, as on Android. -->
 	<key>UISupportedInterfaceOrientations</key>
 	<array>
 		<string>UIInterfaceOrientationPortrait</string>
 	</array>
-	<!-- Portrait only, as on Android. The app is for iPhone only (TARGETED_DEVICE_FAMILY = 1). -->
+	<!--
+	  iPad (TARGETED_DEVICE_FAMILY = "1,2"): every orientation, as iPadOS 26 and later
+	  require for a window that can be resized (UIRequiresFullScreen no longer opts out
+	  from the iOS 27 SDK). The web layout scales to any window (PuzzleStage), so
+	  landscape shows a centred column. An iPhone-only app runs on iPad in a small,
+	  portrait-only window that turns sideways when the iPad is in landscape.
+	-->
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
 	<!-- Only standard HTTPS (the announcements download), which is exempt: no export compliance questions. -->
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
